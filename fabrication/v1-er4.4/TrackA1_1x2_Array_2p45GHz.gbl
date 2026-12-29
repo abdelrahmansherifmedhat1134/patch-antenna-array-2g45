@@ -1,0 +1,17 @@
+G04 Team 36 - 2.45 GHz 1x2 Patch Array - Bottom Copper Solid Ground Plane (gbl)*
+G04 Format: RS-274X, Units: Millimeters, 4.6 Absolute Leading-Zero-Omitted*
+%FSLAX46Y46*%
+%MOMM*%
+%LPD*%
+G75*
+G01*
+%ADD10C,0.100000*%
+D10*
+G36*
+X0Y0D02*
+X136534000Y0D01*
+X136534000Y72622000D01*
+X0Y72622000D01*
+X0Y0D01*
+G37*
+M02*
